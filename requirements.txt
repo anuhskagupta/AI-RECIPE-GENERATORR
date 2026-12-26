@@ -1,0 +1,12 @@
+crewai[google-genai]
+langchain
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-google-genai
+chromadb
+streamlit
+python-dotenv
+audio-recorder-streamlit
+SpeechRecognition
+gTTSstreamlit 
